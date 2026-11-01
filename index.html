@@ -6,7 +6,11 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bibek Kumar Mangaraj – Portfolio</title>
-  <meta name="description" content="Full Stack (MERN) developer with applied machine learning and NLP experience.">
+  <meta name="description" content="Full Stack (MERN) developer with applied machine learning and NLP experience. B.Tech CSE student, ex-System Intern at NALCO.">
+  <meta name="theme-color" content="#121212">
+  <meta property="og:title" content="Bibek Kumar Mangaraj – Full Stack Developer">
+  <meta property="og:description" content="MERN developer building web apps and AI tools. Ex-System Intern at NALCO.">
+  <meta property="og:type" content="website">
 
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
   <link rel="stylesheet" href="./assets/css/style.css">
@@ -21,8 +25,37 @@
     .avatar-box img { border-radius: inherit; object-fit: cover; }
     .skills-item p { color: var(--light-gray); font-size: var(--fs-6); font-weight: var(--fw-300); line-height: 1.6; }
     .project-ph { width: 100%; aspect-ratio: 16 / 10; display: flex; justify-content: center; align-items: center; background: var(--bg-gradient-onyx); color: var(--orange-yellow-crayola); font-size: 52px; }
+    .project-img img { aspect-ratio: 16 / 10; }
     .project-desc { color: var(--light-gray); font-size: var(--fs-6); font-weight: var(--fw-300); line-height: 1.6; margin: 6px 10px 0; }
     .contact-note { color: var(--light-gray); font-size: var(--fs-6); font-weight: var(--fw-300); line-height: 1.6; margin-bottom: 25px; }
+
+    /* about: link row under the intro */
+    .about-text a, .contact-note a { color: var(--orange-yellow-crayola); display: inline; }
+    .about-text a:hover, .contact-note a:hover { text-decoration: underline; }
+
+    /* buttons (resume download, links) */
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+    .pill-btn {
+      position: relative; display: inline-flex; align-items: center; gap: 10px;
+      color: var(--orange-yellow-crayola); background: var(--border-gradient-onyx);
+      padding: 12px 20px; border-radius: 14px; font-size: var(--fs-6);
+      box-shadow: var(--shadow-2); z-index: 1; transition: var(--transition-1);
+    }
+    .pill-btn::before { content: ""; position: absolute; inset: 1px; background: var(--bg-gradient-jet); border-radius: inherit; z-index: -1; transition: var(--transition-1); }
+    .pill-btn:hover { background: var(--bg-gradient-yellow-1); }
+    .pill-btn:hover::before { background: var(--bg-gradient-yellow-2); }
+    .pill-btn ion-icon { display: block; font-size: 18px; }
+
+    /* gallery (beyond code) */
+    .gallery-intro { color: var(--light-gray); font-size: var(--fs-6); font-weight: var(--fw-300); line-height: 1.6; margin-bottom: 25px; }
+    .gallery-list { column-count: 1; column-gap: 20px; margin-bottom: 10px; }
+    .gallery-item { break-inside: avoid; margin-bottom: 20px; }
+    .gallery-item a { position: relative; border-radius: 16px; overflow: hidden; background: var(--bg-gradient-onyx); }
+    .gallery-item img { width: 100%; height: auto; border-radius: 16px; transition: var(--transition-1); }
+    .gallery-item a:hover img { transform: scale(1.04); }
+    .gallery-item figcaption { color: var(--light-gray-70); font-size: var(--fs-6); font-weight: var(--fw-300); line-height: 1.5; margin: 8px 10px 0; }
+    @media (min-width: 580px) { .gallery-list { column-count: 2; } }
+    @media (min-width: 1024px) { .gallery-list { column-count: 3; } }
   </style>
 </head>
 
@@ -107,6 +140,7 @@
           <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
           <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
           <li class="navbar-item"><button class="navbar-link" data-nav-link>Portfolio</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Gallery</button></li>
           <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
         </ul>
       </nav>
@@ -121,17 +155,37 @@
 
         <section class="about-text">
           <p>
-            I'm a Full Stack (MERN) developer with applied machine learning and NLP experience, studying B.Tech in
-            Computer Science and Engineering (CGPA 8.2). I've shipped production web apps in two internships: a
-            self-service employee portal for NALCO and four client-facing e-commerce websites at Codec Technologies India.
+            I came to college at 18 with no plan and a lot of curiosity. Cloning Flipkart in HTML was the moment code
+            stopped being magic and became a puzzle I could solve, and I've been chasing that feeling ever since.
+            Today I'm a B.Tech Computer Science student (CGPA 8.2) at Government College of Engineering, Kalahandi,
+            building full-stack MERN apps and AI tools.
           </p>
 
           <p>
-            I also led development of an AI-powered college placement platform with an NLP resume scoring engine,
-            validated by 100+ students and 15+ faculty. I work with Git, design RESTful APIs, and take projects through
-            to deployment. Outside code, I edit and design our college magazine and take photographs.
+            I've worked on real projects in two internships. At Codec Technologies India I built four client
+            e-commerce websites in a team of six. At NALCO I helped design a self-service portal for retired employees,
+            built a Power BI dashboard for management and co-designed a cybersecurity maturity framework. I also led
+            development of a college placement platform with an NLP resume scorer, tested with 100+ students and
+            15+ faculty.
+          </p>
+
+          <p>
+            Away from the screen I play football, take photographs, and edit and design our college magazine, Quasar.
+            I enjoy sharing what I've learned with juniors and friends, because college took me from a clueless
+            18-year-old to someone who builds things.
           </p>
         </section>
+
+        <div class="btn-row">
+          <a href="./assets/docs/Bibek_Kumar_Mangaraj_Resume.pdf" class="pill-btn" download>
+            <ion-icon name="download-outline"></ion-icon>
+            <span>Download resume</span>
+          </a>
+          <a href="https://linkedin.com/in/bibekmangaraj" class="pill-btn" target="_blank" rel="noopener">
+            <ion-icon name="logo-linkedin"></ion-icon>
+            <span>LinkedIn</span>
+          </a>
+        </div>
 
 
         <section class="service">
@@ -202,6 +256,13 @@
           <h2 class="h2 article-title">Resume</h2>
         </header>
 
+        <div class="btn-row">
+          <a href="./assets/docs/Bibek_Kumar_Mangaraj_Resume.pdf" class="pill-btn" download>
+            <ion-icon name="download-outline"></ion-icon>
+            <span>Download resume (PDF)</span>
+          </a>
+        </div>
+
         <section class="timeline">
           <div class="title-wrapper">
             <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
@@ -229,10 +290,11 @@
               <h4 class="h4 timeline-item-title">System Intern, National Aluminium Company Limited</h4>
               <span>June — July 2026</span>
               <p class="timeline-text">
-                Built a self-service employee portal as a solo intern, where retired employees log in with a unique ID
-                to view pension details, schemes and perks. Created a Power BI dashboard for management, and
-                co-designed a Cybersecurity Maturity Assessment Framework covering 19 security domains (CMMI/NIST),
-                with a 1 to 5 scoring model.
+                Helped design the Hamesha Nalconian portal, a self-service platform where retired employees log in with
+                a unique ID to view pension details, medical claim services, schemes and perks, with text-size and
+                language options for older users. Built a Power BI dashboard that brought research and market data into
+                one report for management, and co-designed a Cybersecurity Maturity Assessment Framework covering
+                19 security domains (CMMI/NIST), with a 1 to 5 scoring model.
               </p>
             </li>
 
@@ -243,6 +305,33 @@
                 Delivered 4 client-ready e-commerce and business websites in 3 months, each passing supervisor review.
                 Built end-to-end shopping systems (listings, cart, checkout) in a 6-member team using React.js,
                 Node.js, MongoDB and Git.
+              </p>
+            </li>
+
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+            <h3 class="h3">Leadership</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Editor and Designer, Quasar (college annual magazine)</h4>
+              <p class="timeline-text">
+                Led a team of contributors to edit and design the magazine, overseeing content quality and visual layout
+                from start to finish, and coordinated writers and designers to publish on schedule.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Vice President, College Literary Club, and Placement Coordinator</h4>
+              <p class="timeline-text">
+                Organising club activities and supporting campus placement efforts at Government College of
+                Engineering, Kalahandi.
               </p>
             </li>
 
@@ -272,11 +361,11 @@
             </li>
             <li class="skills-item">
               <h5 class="h5">Also</h5>
-              <p>Data analytics and visualization, cybersecurity risk assessment, UI/UX design</p>
+              <p>Data analytics and visualization, cybersecurity risk assessment, UI/UX design, photography and video editing</p>
             </li>
             <li class="skills-item">
-              <h5 class="h5">Recognition and leadership</h5>
-              <p>Smart India Hackathon 2025 and 2026 (selected, state level), Startup Odisha 2023-24 (finalist), President of the College Literary Club, Placement Coordinator</p>
+              <h5 class="h5">Recognition and certificates</h5>
+              <p>Smart India Hackathon 2025 and 2026 (selected, state level), Startup Odisha 2023-24 (finalist), Cloud Computing (Coursera), Google certification</p>
             </li>
           </ul>
 
@@ -316,6 +405,18 @@
           <ul class="project-list">
 
             <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://mudira.nalcoindia.co.in:444/" target="_blank" rel="noopener">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/hamesha-nalconian-portal.jpg" alt="Home page of the Hamesha Nalconian portal for NALCO retired employees" loading="lazy" style="object-position: left top;">
+                </figure>
+                <h3 class="project-title">Hamesha Nalconian Portal</h3>
+                <p class="project-category">Web design, front end · NALCO</p>
+                <p class="project-desc">Helped design a self-service portal for NALCO's retired employees to view pension details, medical claim services, circulars and wellness and investment resources, with text-size and language options. Built during my NALCO internship.</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
               <a href="https://github.com/GOJO-1204/COLLEGE_PLACEMENT_PORTAL_">
                 <figure class="project-img">
                   <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
@@ -334,7 +435,7 @@
                   <div class="project-ph"><ion-icon name="pulse-outline"></ion-icon></div>
                 </figure>
                 <h3 class="project-title">Health Insights Agent</h3>
-                <p class="project-category">Streamlit, Groq, LangChain, FAISS, Supabase</p>
+                <p class="project-category">Streamlit · Groq · LangChain · FAISS · Supabase</p>
                 <p class="project-desc">Dual-agent AI health analyzer with a multi-model Llama cascade, RAG-powered Q&amp;A and persistent sessions. Has served 100+ queries.</p>
               </a>
             </li>
@@ -346,7 +447,7 @@
                   <div class="project-ph"><ion-icon name="scale-outline"></ion-icon></div>
                 </figure>
                 <h3 class="project-title">Legal Document Analysis Agent</h3>
-                <p class="project-category">Python, GPT-4o, LangChain, ChromaDB, Flask</p>
+                <p class="project-category">Python · GPT-4o · LangChain · ChromaDB · Flask</p>
                 <p class="project-desc">RAG legal chatbot that indexes 100+ pages of the EU AI Act so you can navigate it by asking questions.</p>
               </a>
             </li>
@@ -358,7 +459,7 @@
                   <div class="project-ph"><ion-icon name="notifications-outline"></ion-icon></div>
                 </figure>
                 <h3 class="project-title">JobMatch AI (in progress)</h3>
-                <p class="project-category">Ruby, AI</p>
+                <p class="project-category">AI · Resume matching · Email alerts</p>
                 <p class="project-desc">AI job alert tool that reads your resume and emails you matching job openings every day.</p>
               </a>
             </li>
@@ -366,6 +467,106 @@
           </ul>
 
         </section>
+
+      </article>
+
+
+      <!-- #GALLERY -->
+      <article class="gallery" data-page="gallery">
+
+        <header>
+          <h2 class="h2 article-title">Beyond code</h2>
+        </header>
+
+        <p class="gallery-intro">
+          Coding is only part of the story. Here is the rest: football, photography, books, our college magazine
+          and sharing what I've learned with others.
+        </p>
+
+        <ul class="gallery-list">
+
+          <li class="gallery-item">
+            <figure>
+              <a href="./assets/images/favourite-2026.jpg" target="_blank" rel="noopener">
+                <img src="./assets/images/favourite-2026.jpg" alt="Silhouetted boats on a calm river under an orange sky with the sun low on the horizon" loading="lazy">
+              </a>
+              <figcaption>My favourite picture of 2026.</figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item">
+            <figure>
+              <a href="./assets/images/design-session.jpg" target="_blank" rel="noopener">
+                <img src="./assets/images/design-session.jpg" alt="Bibek leading a hands-on design session with a group around a table" loading="lazy">
+              </a>
+              <figcaption>Sharing what I've learned in a hands-on design session.</figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item">
+            <figure>
+              <a href="./assets/images/quasar-12th-edition.jpg" target="_blank" rel="noopener">
+                <img src="./assets/images/quasar-12th-edition.jpg" alt="Guests and the editorial team on stage holding copies of the 12th edition of Quasar at its release" loading="lazy">
+              </a>
+              <figcaption>The release of Quasar's 12th edition.</figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item">
+            <figure>
+              <a href="./assets/images/quasar-11th-edition.jpg" target="_blank" rel="noopener">
+                <img src="./assets/images/quasar-11th-edition.jpg" alt="Three students holding copies of the 11th edition of Quasar, the college magazine" loading="lazy">
+              </a>
+              <figcaption>Quasar, 11th edition: our college annual magazine.</figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item">
+            <figure>
+              <a href="./assets/images/photography.jpg" target="_blank" rel="noopener">
+                <img src="./assets/images/photography.jpg" alt="Bibek checking a photo on his camera at dusk" loading="lazy">
+              </a>
+              <figcaption>Photography: shooting, then editing the frames.</figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item">
+            <figure>
+              <a href="./assets/images/book-fair.jpg" target="_blank" rel="noopener">
+                <img src="./assets/images/book-fair.jpg" alt="Bibek reading a book at a book fair stall surrounded by shelves of books" loading="lazy">
+              </a>
+              <figcaption>Happiest around books.</figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item">
+            <figure>
+              <a href="./assets/images/football-goal.jpg" target="_blank" rel="noopener">
+                <img src="./assets/images/football-goal.jpg" alt="Bibek mid-kick near the goal on a football pitch" loading="lazy">
+              </a>
+              <figcaption>Football, my way of switching off.</figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item">
+            <figure>
+              <a href="./assets/images/football-kick.jpg" target="_blank" rel="noopener">
+                <img src="./assets/images/football-kick.jpg" alt="Bibek about to kick a football on an open pitch" loading="lazy">
+              </a>
+              <figcaption>Matchday.</figcaption>
+            </figure>
+          </li>
+
+          <li class="gallery-item">
+            <figure>
+              <a href="./assets/images/campus-group.jpg" target="_blank" rel="noopener">
+                <img src="./assets/images/campus-group.jpg" alt="A large group of friends posing together in a hall" loading="lazy">
+              </a>
+              <figcaption>The people who made college what it was.</figcaption>
+            </figure>
+          </li>
+
+        </ul>
 
       </article>
 
@@ -380,7 +581,18 @@
         <section class="contact-form">
 
           <h3 class="h3 form-title">Contact Form</h3>
-          <p class="contact-note">I'm open to internships and full-time roles. Send a message and it opens in your email app.</p>
+          <p class="contact-note">I'm open to full-time roles in full stack development and applied AI. Send a message below and it opens in your email app, or write to me directly at <a href="mailto:mangarajbibek05@gmail.com">mangarajbibek05@gmail.com</a>.</p>
+
+          <div class="btn-row">
+            <a href="./assets/docs/Bibek_Kumar_Mangaraj_Resume.pdf" class="pill-btn" download>
+              <ion-icon name="download-outline"></ion-icon>
+              <span>Download resume</span>
+            </a>
+            <a href="https://linkedin.com/in/bibekmangaraj" class="pill-btn" target="_blank" rel="noopener">
+              <ion-icon name="logo-linkedin"></ion-icon>
+              <span>Connect on LinkedIn</span>
+            </a>
+          </div>
 
           <form action="mailto:mangarajbibek05@gmail.com" method="post" enctype="text/plain" class="form" data-form>
 
