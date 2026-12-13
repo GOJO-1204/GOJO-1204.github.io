@@ -56,6 +56,13 @@
     .gallery-item figcaption { color: var(--light-gray-70); font-size: var(--fs-6); font-weight: var(--fw-300); line-height: 1.5; margin: 8px 10px 0; }
     @media (min-width: 580px) { .gallery-list { column-count: 2; } }
     @media (min-width: 1024px) { .gallery-list { column-count: 3; } }
+
+    /* CV page */
+    .cv-note { color: var(--light-gray); font-size: var(--fs-6); font-weight: var(--fw-300); line-height: 1.6; margin-bottom: 25px; }
+    .cv-frame { display: block; width: 100%; height: 80vh; min-height: 520px; border: 1px solid var(--jet); border-radius: 16px; background: var(--eerie-black-1); }
+    .cv-fallback { padding: 24px; color: var(--light-gray); font-size: var(--fs-6); font-weight: var(--fw-300); line-height: 1.6; }
+    .cv-fallback a { color: var(--orange-yellow-crayola); }
+    .cv-fallback a:hover { text-decoration: underline; }
   </style>
 </head>
 
@@ -139,6 +146,7 @@
         <ul class="navbar-list">
           <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
           <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>CV</button></li>
           <li class="navbar-item"><button class="navbar-link" data-nav-link>Portfolio</button></li>
           <li class="navbar-item"><button class="navbar-link" data-nav-link>Gallery</button></li>
           <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
@@ -181,6 +189,10 @@
           <a href="./assets/docs/Bibek_Kumar_Mangaraj_Resume.pdf" class="pill-btn" download>
             <ion-icon name="download-outline"></ion-icon>
             <span>Download resume</span>
+          </a>
+          <a href="./assets/docs/Bibek_Kumar_Mangaraj_CV.pdf" class="pill-btn" download>
+            <ion-icon name="download-outline"></ion-icon>
+            <span>Download CV</span>
           </a>
           <a href="https://linkedin.com/in/bibekmangaraj" class="pill-btn" target="_blank" rel="noopener">
             <ion-icon name="logo-linkedin"></ion-icon>
@@ -262,6 +274,10 @@
             <ion-icon name="download-outline"></ion-icon>
             <span>Download resume (PDF)</span>
           </a>
+          <a href="./assets/docs/Bibek_Kumar_Mangaraj_CV.pdf" class="pill-btn" download>
+            <ion-icon name="download-outline"></ion-icon>
+            <span>Download CV (PDF)</span>
+          </a>
         </div>
 
         <section class="timeline">
@@ -291,11 +307,13 @@
               <h4 class="h4 timeline-item-title">System Intern, National Aluminium Company Limited</h4>
               <span>June — July 2026</span>
               <p class="timeline-text">
-                Helped design the Hamesha Nalconian portal, a self-service platform where retired employees log in with
-                a unique ID to view pension details, medical claim services, schemes and perks, with text-size and
-                language options for older users. Built a Power BI dashboard that brought research and market data into
-                one report for management, and co-designed a Cybersecurity Maturity Assessment Framework covering
-                19 security domains (CMMI/NIST), with a 1 to 5 scoring model.
+                Built a self-service employee portal (HTML, CSS, JavaScript) in 2 months as a solo intern, letting
+                retired NALCO employees log in with a unique ID to view pension details, schemes and perks. Created a
+                Power BI dashboard analyzing internal research and competitor data, consolidating it into one
+                supervisor-reviewed report for management. Co-designed a Cybersecurity Maturity Assessment Framework
+                covering 19 security domains with the supervisor, aligned to CMMI and NIST, and built a scoring model
+                that rates controls on Documentation, Implementation, Automation, and Monitoring &amp; Review and
+                generates a 1 to 5 maturity score, delivered as a reusable assessment tool.
               </p>
             </li>
 
@@ -303,9 +321,10 @@
               <h4 class="h4 timeline-item-title">Full-Stack Web Developer, Codec Technologies India</h4>
               <span>June — August 2025</span>
               <p class="timeline-text">
-                Delivered 4 client-ready e-commerce and business websites in 3 months, each passing supervisor review.
-                Built end-to-end shopping systems (listings, cart, checkout) in a 6-member team using React.js,
-                Node.js, MongoDB and Git.
+                Delivered 4 client-ready e-commerce and business websites in 3 months as a 2nd-year student, each
+                passing supervisor review before client handoff. Built end-to-end shopping systems (listings, cart,
+                checkout) that enabled online orders across 2 platforms with zero manual intervention, working in a
+                6-member team across frontend, backend and database layers using React.js, Node.js, MongoDB and Git.
               </p>
             </li>
 
@@ -371,6 +390,45 @@
           </ul>
 
         </section>
+
+      </article>
+
+
+      <!-- #CV -->
+      <article class="cv" data-page="cv">
+
+        <header>
+          <h2 class="h2 article-title">Curriculum Vitae</h2>
+        </header>
+
+        <p class="cv-note">
+          The resume is a one-page summary. The CV is the full version: career profile, education, both internships,
+          three projects with their details, skills, certifications, recognition, leadership and interests.
+          Read it below or download it.
+        </p>
+
+        <div class="btn-row">
+          <a href="./assets/docs/Bibek_Kumar_Mangaraj_CV.pdf" class="pill-btn" download>
+            <ion-icon name="download-outline"></ion-icon>
+            <span>Download CV (PDF)</span>
+          </a>
+          <a href="./assets/docs/Bibek_Kumar_Mangaraj_CV.pdf" class="pill-btn" target="_blank" rel="noopener">
+            <ion-icon name="open-outline"></ion-icon>
+            <span>Open in new tab</span>
+          </a>
+          <a href="./assets/docs/Bibek_Kumar_Mangaraj_Resume.pdf" class="pill-btn" download>
+            <ion-icon name="document-text-outline"></ion-icon>
+            <span>One-page resume</span>
+          </a>
+        </div>
+
+        <object class="cv-frame" data="./assets/docs/Bibek_Kumar_Mangaraj_CV.pdf#view=FitH" type="application/pdf" aria-label="Curriculum vitae of Bibek Kumar Mangaraj">
+          <p class="cv-fallback">
+            Your browser can't show the PDF here.
+            <a href="./assets/docs/Bibek_Kumar_Mangaraj_CV.pdf" target="_blank" rel="noopener">Open the CV</a>
+            or use the download button above.
+          </p>
+        </object>
 
       </article>
 
@@ -588,6 +646,10 @@
             <a href="./assets/docs/Bibek_Kumar_Mangaraj_Resume.pdf" class="pill-btn" download>
               <ion-icon name="download-outline"></ion-icon>
               <span>Download resume</span>
+            </a>
+            <a href="./assets/docs/Bibek_Kumar_Mangaraj_CV.pdf" class="pill-btn" download>
+              <ion-icon name="download-outline"></ion-icon>
+              <span>Download CV</span>
             </a>
             <a href="https://linkedin.com/in/bibekmangaraj" class="pill-btn" target="_blank" rel="noopener">
               <ion-icon name="logo-linkedin"></ion-icon>
